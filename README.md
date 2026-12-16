@@ -1,6 +1,6 @@
 # 1KBackup
 
-Encrypted quarterly backup archive (`1KBackup.zip`, AES-256).
+Encrypted backup archive (`1KBackup.zip`, AES-256).
 
 Only the **latest** backup is kept in the single [`latest` release](https://github.com/1karzma/1KBackup/releases/tag/latest).
 
